@@ -1,0 +1,23 @@
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* معرفی فونت ایران سنس */
+@font-face {
+  font-family: "IRANSans";
+  src: url("../fonts/IRANSansLight.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* معرفی فونت به Tailwind نسخه 4 */
+@theme {
+  --font-iransans: "IRANSans", sans-serif;
+}
+
+/* فونت پیش‌فرض کل صفحه */
+body {
+  font-family: "IRANSans", sans-serif;
+  font-weight: 300;
+}
