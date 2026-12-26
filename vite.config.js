@@ -3,7 +3,7 @@ import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  base: "/Golestan-2/",
+ base: "/Golestan-2/",
   plugins: [tailwindcss()],
   build: {
     rolldownOptions: {

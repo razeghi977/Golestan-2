@@ -17,6 +17,8 @@ setTimeout(() => {
   });
 
   const made = document.querySelector(".made");
-  made.classList.add("lg:-translate-x-50");
 
+  if (made) {
+    made.classList.add("lg:-translate-x-50");
+  }
 }, 500);

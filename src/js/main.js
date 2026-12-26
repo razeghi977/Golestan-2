@@ -1,2 +1,2 @@
-import "../nax/nax.js";
 import "../css/main.css";
+import "../nax/nax.js";

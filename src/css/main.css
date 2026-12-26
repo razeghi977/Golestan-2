@@ -1,5 +1,6 @@
-
 @import "tailwindcss";
+@source "../../index.html";
+@source "../../product.html";
 @plugin "daisyui";
 
 /* معرفی فونت ایران سنس */
